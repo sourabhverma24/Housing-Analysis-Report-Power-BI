@@ -30,3 +30,40 @@ Visualizations
 - Average Nominal Interest Rate (%) by House Type
 - Total YTD Sales
 Dashboard Preview
+<img width="1718" height="872" alt="Screenshot 2026-11-30 141503" src="https://github.com/user-attachments/assets/ebf42783-afe4-4ffe-a2c1-f17825ad2020" />
+
+Page 3 – House Type Analysis
+This page enables users to explore housing metrics across house types using report filters.
+Slicers / Filters
+- Area
+- City
+- Region
+- Sales Type
+Visualizations
+- Average Offer Price and Average Purchase Price by House Type
+- Average Inflation Rate and Average Nominal Interest Rate by House Type
+- Average SQM and Average SQM Price by House Type
+Dashboard Preview
+
+Tools and Technologies
+- Power BI Desktop – Report design, data modeling, and visualization
+- DAX – KPI and analytical calculations
+- Power Query – Data preparation and transformation
+- Data visualization – Charts, filters, and report analysis
+Key Analysis Areas
+- Housing-market trends and regional median purchase prices
+- Offer price compared with purchase price
+- Year-over-year sales growth by sales type
+- Regional sales and average sale-price comparisons
+- Price-per-square-meter analysis by sales type
+- Nominal interest rate and inflation metrics by house type
+- Year-to-date sales
+- Interactive house-type comparisons using area, city, region, and sales-type filters
+Project Files
+- HousingAnalysisReport.pbix – Power BI report file
+- images/ – Dashboard screenshots
+How to View the Report
+1. Download the .pbix file from this repository.
+2. Open the file using Power BI Desktop.
+3. Explore all three report pages and use the available slicers and visuals.
+Note: Dashboard screenshots are provided for preview. Download the Power BI report file to explore the report interactively in Power BI Desktop.
