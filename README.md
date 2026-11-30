@@ -44,12 +44,14 @@ Visualizations
 - Average Inflation Rate and Average Nominal Interest Rate by House Type
 - Average SQM and Average SQM Price by House Type
 Dashboard Preview
+<img width="1717" height="869" alt="Screenshot 2026-11-30 140906" src="https://github.com/user-attachments/assets/2a8ae824-4b90-4570-802c-07a392504e8f" />
 
 Tools and Technologies
 - Power BI Desktop – Report design, data modeling, and visualization
 - DAX – KPI and analytical calculations
 - Power Query – Data preparation and transformation
 - Data visualization – Charts, filters, and report analysis
+- Data Source - MSSQL
 Key Analysis Areas
 - Housing-market trends and regional median purchase prices
 - Offer price compared with purchase price
